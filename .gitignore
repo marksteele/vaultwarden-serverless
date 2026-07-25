@@ -1,0 +1,5 @@
+.terraform/
+*.tfstate*
+backup_lambda.zip
+backup_pkg/
+terraform.tfvars
